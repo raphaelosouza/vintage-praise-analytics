@@ -1,0 +1,15 @@
+periodo_inicio,periodo_fim,metrica,formato,valor,observacao
+2026-09-03,2026-12-01,visualizacoes,Total,36582,
+2026-09-03,2026-12-01,visualizadores,Total,4223,
+2026-09-03,2026-12-01,visualizacoes,Reels,16000,valor arredondado ("16 mil" no painel)
+2026-09-03,2026-12-01,visualizacoes,Posts,11000,valor arredondado ("11 mil" no painel)
+2026-09-03,2026-12-01,visualizacoes,Stories,9400,valor arredondado ("9.4 mil" no painel)
+2026-09-03,2026-12-01,visualizacoes,Videos ao vivo,0,
+2026-09-03,2026-12-01,interacoes,Posts,883,
+2026-09-03,2026-12-01,interacoes,Reels,803,
+2026-09-03,2026-12-01,interacoes,Stories,671,
+2026-09-03,2026-12-01,interacoes,Videos ao vivo,0,
+2026-09-03,2026-12-01,atividade_perfil,Visitas ao perfil,352,
+2026-09-03,2026-12-01,atividade_perfil,Toques no link da bio,6,
+2026-09-03,2026-12-01,atividade_perfil,Toques no endereco comercial,0,
+2026-12-01,2026-12-01,seguidores_total,Perfil,714,posicao em 01/12/2026 (PDF do Edits)

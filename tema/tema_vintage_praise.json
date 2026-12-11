@@ -1,0 +1,46 @@
+{
+  "name": "Vintage Praise",
+  "dataColors": [
+    "#a8432a",
+    "#1f6668",
+    "#dd9726",
+    "#232c35",
+    "#cc9f69",
+    "#7a3027",
+    "#e5825f",
+    "#8a6a46"
+  ],
+  "background": "#f3efe6",
+  "foreground": "#232c35",
+  "tableAccent": "#a8432a",
+  "good": "#1f6668",
+  "neutral": "#dd9726",
+  "bad": "#a8432a",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#232c35"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#232c35"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#232c35"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#232c35"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }],
+        "dropShadow": [{ "show": false }]
+      }
+    }
+  }
+}
